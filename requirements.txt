@@ -1,0 +1,5 @@
+streamlit
+pandas
+numpy
+ultralytics
+opencv-contrib-python>=4.8
